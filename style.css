@@ -225,3 +225,70 @@ h2 { font-size: clamp(33px, 3.6vw, 49px); font-weight: 650; line-height: 1.15; l
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* ---------- Featured project (Bora Combinar) ---------- */
+.featured-project { position: relative; background: linear-gradient(160deg, #1b2620 0%, #171a1f 42%, #16181d 100%); border: 1px solid #3c5a47; border-radius: 14px; overflow: hidden; margin-bottom: 28px; box-shadow: 0 30px 70px #00000055; }
+.featured-project::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--purple)); }
+.featured-head { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); border-bottom: 1px solid #2c3530; }
+.featured-art { position: relative; min-height: 360px; display: grid; place-items: center; overflow: hidden; background: radial-gradient(circle at 25% 15%, #3f8a64, transparent 55%), radial-gradient(circle at 85% 90%, #6656b0, transparent 50%), #1d3328; }
+.agenda-window { width: 78%; background: #f4f6fa; border-radius: 9px; box-shadow: 0 25px 55px #0b1a1288; transform: rotate(-2.5deg) translateX(-6%); overflow: hidden; }
+.agenda-window .art-bar { background: #10483a; height: 22px; }
+.agenda-window .art-bar span { margin-left: 8px; color: #b6f4cecc; font-size: 8px; letter-spacing: .08em; }
+.agenda-body { display: flex; height: 190px; }
+.agenda-side { width: 17%; background: #0e3b30; padding: 16px 9px; display: grid; align-content: start; gap: 11px; }
+.agenda-side b { height: 5px; border-radius: 4px; background: #3d6f60; }
+.agenda-side b.on { background: var(--accent); }
+.agenda-main { flex: 1; padding: 12px; }
+.agenda-kpis { display: flex; gap: 7px; }
+.agenda-kpis i { flex: 1; font-style: normal; background: #fff; border: 1px solid #e3e7ee; border-radius: 5px; padding: 6px 7px; color: #6b7280; font-size: 7px; line-height: 1.3; }
+.agenda-kpis em { display: block; font-style: normal; font-weight: 800; color: #0f2e25; font-size: 11px; }
+.agenda-grid { margin-top: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.slot { border-radius: 4px; padding: 7px 6px; font-size: 7.5px; font-weight: 700; color: #fff; }
+.slot.s1 { background: #0e7490; } .slot.s2 { background: #15803d; } .slot.s3 { background: #0369a1; }
+.slot.s4 { background: #b7791f; } .slot.s5 { background: #7c3aed; } .slot.s6 { background: #f97316; }
+.agenda-phone { position: absolute; right: 7%; bottom: 13%; width: 112px; background: #111; border: 3px solid #2b2b2b; border-radius: 16px; padding: 9px 8px 10px; transform: rotate(4deg); box-shadow: 0 20px 40px #00000088; }
+.phone-top { width: 34px; height: 4px; border-radius: 4px; background: #333; margin: 0 auto 8px; }
+.agenda-phone b { display: block; color: #f5f5f5; font-size: 8px; margin-bottom: 6px; }
+.phone-slots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; }
+.phone-slots i { font-style: normal; text-align: center; font-size: 7px; color: #d4a017; border: 1px solid #3a3a3a; border-radius: 4px; padding: 3px 0; }
+.phone-slots i.on { background: #d4a017; color: #111; border-color: #d4a017; font-weight: 800; }
+.agenda-phone > span { display: block; margin-top: 7px; text-align: center; font-size: 7px; color: var(--accent); }
+.featured-art .art-index { color: #ffffffcc; }
+.featured-intro { padding: 34px 34px 30px; display: flex; flex-direction: column; justify-content: center; }
+.featured-intro h3 { font-size: clamp(30px, 3.4vw, 42px); font-weight: 700; letter-spacing: -.04em; margin: 14px 0 12px; }
+.featured-intro p { color: #a9b0aa; font-size: 14px; line-height: 1.75; margin-bottom: 14px; }
+.featured-intro .featured-lead { color: #dfe5e0; font-size: 15.5px; }
+.featured-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+.featured-columns { display: grid; grid-template-columns: 1fr 1fr; }
+.featured-col { padding: 30px 34px 34px; }
+.featured-col + .featured-col { border-left: 1px solid #2c3530; }
+.featured-col h4 { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text); margin: 0 0 14px; }
+.featured-col h4 i { color: var(--accent); font-size: 15px; }
+.featured-col h4:not(:first-child) { margin-top: 28px; }
+.featured-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.featured-list li { position: relative; padding-left: 18px; color: #a9b0aa; font-size: 13px; line-height: 1.65; }
+.featured-list li::before { content: "✳"; position: absolute; left: 0; top: 0; color: var(--accent); font-size: 10px; }
+.featured-list strong { color: var(--text); font-weight: 650; }
+.demo-views { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.demo-view { display: flex; align-items: center; gap: 12px; padding: 12px 13px; border: 1px solid #30363a; border-radius: 8px; background: #14171b; transition: border-color .2s, background .2s; }
+.demo-view:hover { border-color: var(--accent); background: #18221d; }
+.demo-view > i { display: grid; place-items: center; flex: 0 0 34px; height: 34px; border-radius: 6px; background: #222c26; color: var(--accent); font-size: 16px; }
+.demo-view strong { display: block; color: var(--text); font-size: 12.5px; }
+.demo-view small { display: block; color: #8d958f; font-size: 11px; line-height: 1.35; }
+.featured-details { margin-top: 16px; }
+.featured-details p { color: #a9b0aa; font-size: 13px; line-height: 1.7; }
+.stack-groups { display: grid; gap: 12px; }
+.stack-groups > div > span { display: block; color: #7b837d; font-size: 9.5px; font-weight: 700; letter-spacing: .16em; margin-bottom: 6px; }
+.featured-project .tags span { background: #14171b; }
+
+@media (max-width: 991.98px) {
+  .featured-head, .featured-columns { grid-template-columns: 1fr; }
+  .featured-col + .featured-col { border-left: 0; border-top: 1px solid #2c3530; }
+  .featured-art { min-height: 300px; }
+}
+@media (max-width: 575.98px) {
+  .featured-intro, .featured-col { padding: 24px 20px; }
+  .demo-views { grid-template-columns: 1fr; }
+  .agenda-window { width: 86%; transform: rotate(-2deg) translateX(-4%); }
+  .agenda-phone { width: 96px; right: 4%; }
+}
