@@ -280,15 +280,34 @@ h2 { font-size: clamp(33px, 3.6vw, 49px); font-weight: 650; line-height: 1.15; l
 .stack-groups { display: grid; gap: 12px; }
 .stack-groups > div > span { display: block; color: #7b837d; font-size: 9.5px; font-weight: 700; letter-spacing: .16em; margin-bottom: 6px; }
 .featured-project .tags span { background: #14171b; }
+.featured-note { display: flex; gap: 8px; margin: 12px 0 0; color: #8d958f; font-size: 12px; line-height: 1.6; }
+.featured-note i { color: var(--accent); margin-top: 1px; }
+.featured-note code { color: var(--accent); font-size: 11.5px; }
+
+/* Second development stage of the featured project: 12 numbered improvements. */
+.featured-phase { border-top: 1px solid #2c3530; padding: 30px 34px 34px; background: linear-gradient(180deg, #111915 0%, transparent 100%); }
+.phase-head { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 14px; row-gap: 8px; margin-bottom: 22px; }
+.phase-badge { border: 1px solid var(--accent); color: var(--accent); border-radius: 4px; padding: 4px 9px; font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+.phase-head h4 { display: flex; align-items: center; gap: 9px; margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text); }
+.phase-head h4 i { color: var(--accent); font-size: 15px; }
+.phase-head p { grid-column: 1 / -1; margin: 0; max-width: 760px; color: #a9b0aa; font-size: 13.5px; line-height: 1.7; }
+.phase-list { list-style: none; counter-reset: phase; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.phase-list li { counter-increment: phase; position: relative; padding: 12px 13px 12px 46px; border: 1px solid #30363a; border-radius: 8px; background: #14171b; }
+.phase-list li::before { content: counter(phase, decimal-leading-zero); position: absolute; left: 13px; top: 12px; color: var(--accent); font-size: 12px; font-weight: 700; }
+.phase-list strong { display: block; color: var(--text); font-size: 12.5px; font-weight: 650; margin-bottom: 2px; }
+.phase-list span { display: block; color: #8d958f; font-size: 11.5px; line-height: 1.5; }
 
 @media (max-width: 991.98px) {
   .featured-head, .featured-columns { grid-template-columns: 1fr; }
   .featured-col + .featured-col { border-left: 0; border-top: 1px solid #2c3530; }
   .featured-art { min-height: 300px; }
+  .phase-list { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 575.98px) {
   .featured-intro, .featured-col { padding: 24px 20px; }
   .demo-views { grid-template-columns: 1fr; }
+  .featured-phase { padding: 24px 20px; }
+  .phase-list { grid-template-columns: 1fr; }
   .agenda-window { width: 86%; transform: rotate(-2deg) translateX(-4%); }
   .agenda-phone { width: 96px; right: 4%; }
 }
